@@ -1,0 +1,118 @@
+{
+  "idempotency": {
+    "create_status": 202,
+    "replay_status": 202,
+    "replay_same_task_id": true,
+    "idempotent_replayed_header": "true",
+    "conflict_status": 422,
+    "conflict_code": "idempotency_key_reused",
+    "conflict_body": {
+      "error": {
+        "message": "This Idempotency-Key was sent with another body. Send a new key for a new task",
+        "type": "invalid_request_error",
+        "code": "idempotency_key_reused",
+        "request_id": "52246367f08d4cef839b3c7c155ec328"
+      }
+    }
+  },
+  "mid_run_files_and_cancel": {
+    "task_id": "task_45ec25c99db94916843b432151e83f0e",
+    "files_while_running": {
+      "status": 409,
+      "code": "task_not_finished"
+    },
+    "cancel_requested": true,
+    "final_status": "cancelled",
+    "raw_usage": {
+      "cost": {
+        "model_usd": 0.00593,
+        "total_usd": 0.006263,
+        "browser_usd": 0.0003333333333333333,
+        "traffic_usd": null
+      },
+      "steps": 1,
+      "cost_usd": 0.00593,
+      "model_calls": 3,
+      "input_tokens": 6181,
+      "output_tokens": 604,
+      "browser_minutes": 0.31,
+      "browser_seconds": 18,
+      "browser_traffic_mb": null,
+      "cached_input_tokens": 0
+    }
+  },
+  "budget_cap_001": {
+    "task_id": "task_9ca338eed4f3450aba3c2ccdef465650",
+    "cap_usd": 0.01,
+    "status": "failed",
+    "error": {
+      "code": "budget_exceeded",
+      "message": "Spent $0.02"
+    },
+    "raw_usage": {
+      "cost": {
+        "model_usd": 0.02376,
+        "total_usd": 0.024093,
+        "browser_usd": 0.0003333333333333333,
+        "traffic_usd": null
+      },
+      "steps": 1,
+      "cost_usd": 0.02376,
+      "model_calls": 2,
+      "input_tokens": 8114,
+      "output_tokens": 87,
+      "browser_minutes": 0.1,
+      "browser_seconds": 6,
+      "browser_traffic_mb": null,
+      "cached_input_tokens": 0
+    }
+  },
+  "url_edge_cases": {
+    "http://127.0.0.1:8080": {
+      "task_id": "task_37a275689c7846e89c4e81ec1a4ca1b9",
+      "status": "completed",
+      "error": null,
+      "output_text": "`http://127.0.0.1:8080` could not be reached. The browser reported `ERR_CONNECTION_REFUSED` and displayed \u201cThis site can\u2019t be reached.\u201d I couldn\u2019t read any page content.",
+      "raw_usage": {
+        "cost": {
+          "model_usd": 0.005479,
+          "total_usd": 0.005812,
+          "browser_usd": 0.0003333333333333333,
+          "traffic_usd": null
+        },
+        "steps": 2,
+        "cost_usd": 0.005479,
+        "model_calls": 3,
+        "input_tokens": 11500,
+        "output_tokens": 572,
+        "browser_minutes": 0.22,
+        "browser_seconds": 13,
+        "browser_traffic_mb": null,
+        "cached_input_tokens": 4021
+      }
+    },
+    "https://nonexistent-moss-test.invalid": {
+      "task_id": "task_71b47a05a6df431d861e17e0273878b7",
+      "status": "completed",
+      "error": null,
+      "output_text": "The URL did not load, so I couldn\u2019t read any site content. The browser showed: \u201cThis site can\u2019t be reached\u201d and reported `ERR_SOCKS_CONNECTION_FAILED`.",
+      "raw_usage": {
+        "cost": {
+          "model_usd": 0.00635,
+          "total_usd": 0.006683,
+          "browser_usd": 0.0003333333333333333,
+          "traffic_usd": null
+        },
+        "steps": 3,
+        "cost_usd": 0.00635,
+        "model_calls": 6,
+        "input_tokens": 22509,
+        "output_tokens": 875,
+        "browser_minutes": 0.4,
+        "browser_seconds": 24,
+        "browser_traffic_mb": null,
+        "cached_input_tokens": 11080
+      }
+    }
+  }
+}

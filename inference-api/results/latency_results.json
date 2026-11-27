@@ -1,0 +1,926 @@
+{
+  "meta": {
+    "run_at_utc": "2026-11-26T12:26:08.610485+00:00",
+    "httpx_version": "0.28.1",
+    "base_url": "https://inference.moss.dev/v1",
+    "model": "moss/fastlane-1",
+    "index": "faq",
+    "run_id": 1795695933,
+    "pause_between_requests_s": 0.25,
+    "notes": [
+      "One untimed warm-up request first, so timed requests reuse the connection.",
+      "Inputs include run_id, so uncached requests cannot hit earlier cache entries.",
+      "x_moss_retrieve_ms and x_envoy_upstream_ms are read from response headers."
+    ]
+  },
+  "warmup_status": 200,
+  "network_baseline_ms": {
+    "n": 10,
+    "min": 251.59,
+    "p50": 278.73,
+    "p95": 516.33,
+    "max": 547.36,
+    "non_200": [],
+    "samples": [
+      {
+        "status": 200,
+        "ms": 277.34
+      },
+      {
+        "status": 200,
+        "ms": 260.86
+      },
+      {
+        "status": 200,
+        "ms": 547.36
+      },
+      {
+        "status": 200,
+        "ms": 301.81
+      },
+      {
+        "status": 200,
+        "ms": 280.12
+      },
+      {
+        "status": 200,
+        "ms": 478.4
+      },
+      {
+        "status": 200,
+        "ms": 312.2
+      },
+      {
+        "status": 200,
+        "ms": 273.01
+      },
+      {
+        "status": 200,
+        "ms": 268.45
+      },
+      {
+        "status": 200,
+        "ms": 251.59
+      }
+    ]
+  },
+  "uncached_grounded": {
+    "requests": 20,
+    "non_200": [],
+    "ttft_ms": {
+      "n": 20,
+      "min": 351.0,
+      "p50": 379.39,
+      "p95": 522.62,
+      "max": 1172.87
+    },
+    "ttfb_ms": {
+      "n": 20,
+      "min": 350.53,
+      "p50": 374.7,
+      "p95": 520.87,
+      "max": 1171.63
+    },
+    "x_moss_retrieve_ms": {
+      "n": 20,
+      "min": 10.1,
+      "p50": 10.4,
+      "p95": 12.22,
+      "max": 29.6
+    },
+    "x_envoy_upstream_ms": {
+      "n": 20,
+      "min": 104.0,
+      "p50": 109.0,
+      "p95": 125.05,
+      "max": 126.0
+    },
+    "rows": [
+      {
+        "status": 200,
+        "ttfb_ms": 363.18,
+        "ttft_ms": 372.79,
+        "retrieve_ms": 11.3,
+        "upstream_ms": 106.0,
+        "headers": {
+          "x-envoy-upstream-service-time": "106",
+          "x-moss-box": "gh013",
+          "x-moss-request-id": "c14b1c71527c442c9659b2d246440b66",
+          "x-moss-retrieve-ms": "11.3",
+          "x-ratelimit-limit-requests": "120",
+          "x-ratelimit-limit-tokens": "600000",
+          "x-ratelimit-remaining-requests": "9",
+          "x-ratelimit-remaining-tokens": "599194",
+          "x-ratelimit-reset-requests": "1s",
+          "x-ratelimit-reset-tokens": "1s"
+        }
+      },
+      {
+        "status": 200,
+        "ttfb_ms": 400.38,
+        "ttft_ms": 401.93,
+        "retrieve_ms": 10.6,
+        "upstream_ms": 104.0,
+        "headers": {
+          "x-envoy-upstream-service-time": "104",
+          "x-moss-box": "gh013",
+          "x-moss-request-id": "97f282cdee954d1c9d46824f3af1f463",
+          "x-moss-retrieve-ms": "10.6",
+          "x-ratelimit-limit-requests": "120",
+          "x-ratelimit-limit-tokens": "600000",
+          "x-ratelimit-remaining-requests": "9",
+          "x-ratelimit-remaining-tokens": "599187",
+          "x-ratelimit-reset-requests": "1s",
+          "x-ratelimit-reset-tokens": "1s"
+        }
+      },
+      {
+        "status": 200,
+        "ttfb_ms": 392.97,
+        "ttft_ms": 394.19,
+        "retrieve_ms": 10.7,
+        "upstream_ms": 108.0,
+        "headers": {
+          "x-envoy-upstream-service-time": "108",
+          "x-moss-box": "gh013",
+          "x-moss-request-id": "a5b3b082b0c74a5b95fbb454769853ca",
+          "x-moss-retrieve-ms": "10.7",
+          "x-ratelimit-limit-requests": "120",
+          "x-ratelimit-limit-tokens": "600000",
+          "x-ratelimit-remaining-requests": "9",
+          "x-ratelimit-remaining-tokens": "599188",
+          "x-ratelimit-reset-requests": "1s",
+          "x-ratelimit-reset-tokens": "1s"
+        }
+      },
+      {
+        "status": 200,
+        "ttfb_ms": 394.2,
+        "ttft_ms": 466.64,
+        "retrieve_ms": 10.4,
+        "upstream_ms": 105.0,
+        "headers": {
+          "x-envoy-upstream-service-time": "105",
+          "x-moss-box": "gh013",
+          "x-moss-request-id": "f22867f5474047c7b75a09c7475f497d",
+          "x-moss-retrieve-ms": "10.4",
+          "x-ratelimit-limit-requests": "120",
+          "x-ratelimit-limit-tokens": "600000",
+          "x-ratelimit-remaining-requests": "9",
+          "x-ratelimit-remaining-tokens": "599185",
+          "x-ratelimit-reset-requests": "1s",
+          "x-ratelimit-reset-tokens": "1s"
+        }
+      },
+      {
+        "status": 200,
+        "ttfb_ms": 1171.63,
+        "ttft_ms": 1172.87,
+        "retrieve_ms": 10.5,
+        "upstream_ms": 108.0,
+        "headers": {
+          "x-envoy-upstream-service-time": "108",
+          "x-moss-box": "gh013",
+          "x-moss-request-id": "cdb773490c2c4165b2be538cba59c96e",
+          "x-moss-retrieve-ms": "10.5",
+          "x-ratelimit-limit-requests": "120",
+          "x-ratelimit-limit-tokens": "600000",
+          "x-ratelimit-remaining-requests": "9",
+          "x-ratelimit-remaining-tokens": "599186",
+          "x-ratelimit-reset-requests": "1s",
+          "x-ratelimit-reset-tokens": "1s"
+        }
+      },
+      {
+        "status": 200,
+        "ttfb_ms": 486.62,
+        "ttft_ms": 488.4,
+        "retrieve_ms": 29.6,
+        "upstream_ms": 126.0,
+        "headers": {
+          "x-envoy-upstream-service-time": "126",
+          "x-moss-box": "gh013",
+          "x-moss-request-id": "91d05bb208614317bf80f4fa423d24c5",
+          "x-moss-retrieve-ms": "29.6",
+          "x-ratelimit-limit-requests": "120",
+          "x-ratelimit-limit-tokens": "600000",
+          "x-ratelimit-remaining-requests": "9",
+          "x-ratelimit-remaining-tokens": "599377",
+          "x-ratelimit-reset-requests": "1s",
+          "x-ratelimit-reset-tokens": "1s"
+        }
+      },
+      {
+        "status": 200,
+        "ttfb_ms": 350.53,
+        "ttft_ms": 351.0,
+        "retrieve_ms": 10.4,
+        "upstream_ms": 107.0,
+        "headers": {
+          "x-envoy-upstream-service-time": "107",
+          "x-moss-box": "gh013",
+          "x-moss-request-id": "c7ef93ac8daa41cfb3e448862e3d2662",
+          "x-moss-retrieve-ms": "10.4",
+          "x-ratelimit-limit-requests": "120",
+          "x-ratelimit-limit-tokens": "600000",
+          "x-ratelimit-remaining-requests": "9",
+          "x-ratelimit-remaining-tokens": "599185",
+          "x-ratelimit-reset-requests": "1s",
+          "x-ratelimit-reset-tokens": "1s"
+        }
+      },
+      {
+        "status": 200,
+        "ttfb_ms": 430.04,
+        "ttft_ms": 440.84,
+        "retrieve_ms": 10.4,
+        "upstream_ms": 111.0,
+        "headers": {
+          "x-envoy-upstream-service-time": "111",
+          "x-moss-box": "gh013",
+          "x-moss-request-id": "fc37214d1a604392ab0c20d1385e1aec",
+          "x-moss-retrieve-ms": "10.4",
+          "x-ratelimit-limit-requests": "120",
+          "x-ratelimit-limit-tokens": "600000",
+          "x-ratelimit-remaining-requests": "9",
+          "x-ratelimit-remaining-tokens": "599186",
+          "x-ratelimit-reset-requests": "1s",
+          "x-ratelimit-reset-tokens": "1s"
+        }
+      },
+      {
+        "status": 200,
+        "ttfb_ms": 363.43,
+        "ttft_ms": 363.76,
+        "retrieve_ms": 10.4,
+        "upstream_ms": 107.0,
+        "headers": {
+          "x-envoy-upstream-service-time": "107",
+          "x-moss-box": "gh013",
+          "x-moss-request-id": "24a99f4dacfc449993558cfeab352dcf",
+          "x-moss-retrieve-ms": "10.4",
+          "x-ratelimit-limit-requests": "120",
+          "x-ratelimit-limit-tokens": "600000",
+          "x-ratelimit-remaining-requests": "9",
+          "x-ratelimit-remaining-tokens": "599186",
+          "x-ratelimit-reset-requests": "1s",
+          "x-ratelimit-reset-tokens": "1s"
+        }
+      },
+      {
+        "status": 200,
+        "ttfb_ms": 374.45,
+        "ttft_ms": 375.06,
+        "retrieve_ms": 10.1,
+        "upstream_ms": 106.0,
+        "headers": {
+          "x-envoy-upstream-service-time": "106",
+          "x-moss-box": "gh013",
+          "x-moss-request-id": "5209883d8b2c4a45be23844251879bc2",
+          "x-moss-retrieve-ms": "10.1",
+          "x-ratelimit-limit-requests": "120",
+          "x-ratelimit-limit-tokens": "600000",
+          "x-ratelimit-remaining-requests": "9",
+          "x-ratelimit-remaining-tokens": "599182",
+          "x-ratelimit-reset-requests": "1s",
+          "x-ratelimit-reset-tokens": "1s"
+        }
+      },
+      {
+        "status": 200,
+        "ttfb_ms": 370.51,
+        "ttft_ms": 400.02,
+        "retrieve_ms": 10.6,
+        "upstream_ms": 112.0,
+        "headers": {
+          "x-envoy-upstream-service-time": "112",
+          "x-moss-box": "gh013",
+          "x-moss-request-id": "758152778d90482f80e93d76b73740ae",
+          "x-moss-retrieve-ms": "10.6",
+          "x-ratelimit-limit-requests": "120",
+          "x-ratelimit-limit-tokens": "600000",
+          "x-ratelimit-remaining-requests": "9",
+          "x-ratelimit-remaining-tokens": "599188",
+          "x-ratelimit-reset-requests": "1s",
+          "x-ratelimit-reset-tokens": "1s"
+        }
+      },
+      {
+        "status": 200,
+        "ttfb_ms": 372.1,
+        "ttft_ms": 372.53,
+        "retrieve_ms": 10.4,
+        "upstream_ms": 109.0,
+        "headers": {
+          "x-envoy-upstream-service-time": "109",
+          "x-moss-box": "gh013",
+          "x-moss-request-id": "8fc42704d7fd4f1684abcfd5cef57834",
+          "x-moss-retrieve-ms": "10.4",
+          "x-ratelimit-limit-requests": "120",
+          "x-ratelimit-limit-tokens": "600000",
+          "x-ratelimit-remaining-requests": "9",
+          "x-ratelimit-remaining-tokens": "599185",
+          "x-ratelimit-reset-requests": "1s",
+          "x-ratelimit-reset-tokens": "1s"
+        }
+      },
+      {
+        "status": 200,
+        "ttfb_ms": 374.95,
+        "ttft_ms": 375.27,
+        "retrieve_ms": 10.4,
+        "upstream_ms": 110.0,
+        "headers": {
+          "x-envoy-upstream-service-time": "110",
+          "x-moss-box": "gh013",
+          "x-moss-request-id": "d4b313c5801f4bb1be80b2055afdcb60",
+          "x-moss-retrieve-ms": "10.4",
+          "x-ratelimit-limit-requests": "120",
+          "x-ratelimit-limit-tokens": "600000",
+          "x-ratelimit-remaining-requests": "9",
+          "x-ratelimit-remaining-tokens": "599185",
+          "x-ratelimit-reset-requests": "1s",
+          "x-ratelimit-reset-tokens": "1s"
+        }
+      },
+      {
+        "status": 200,
+        "ttfb_ms": 383.08,
+        "ttft_ms": 383.51,
+        "retrieve_ms": 10.3,
+        "upstream_ms": 110.0,
+        "headers": {
+          "x-envoy-upstream-service-time": "110",
+          "x-moss-box": "gh013",
+          "x-moss-request-id": "03c85fc75db4428b8cb886cc6a1419a8",
+          "x-moss-retrieve-ms": "10.3",
+          "x-ratelimit-limit-requests": "120",
+          "x-ratelimit-limit-tokens": "600000",
+          "x-ratelimit-remaining-requests": "9",
+          "x-ratelimit-remaining-tokens": "599184",
+          "x-ratelimit-reset-requests": "1s",
+          "x-ratelimit-reset-tokens": "1s"
+        }
+      },
+      {
+        "status": 200,
+        "ttfb_ms": 409.2,
+        "ttft_ms": 409.76,
+        "retrieve_ms": 10.5,
+        "upstream_ms": 125.0,
+        "headers": {
+          "x-envoy-upstream-service-time": "125",
+          "x-moss-box": "gh013",
+          "x-moss-request-id": "d91807b0a1aa47fcaae5041a764f7552",
+          "x-moss-retrieve-ms": "10.5",
+          "x-ratelimit-limit-requests": "120",
+          "x-ratelimit-limit-tokens": "600000",
+          "x-ratelimit-remaining-requests": "9",
+          "x-ratelimit-remaining-tokens": "599187",
+          "x-ratelimit-reset-requests": "1s",
+          "x-ratelimit-reset-tokens": "1s"
+        }
+      },
+      {
+        "status": 200,
+        "ttfb_ms": 369.16,
+        "ttft_ms": 370.66,
+        "retrieve_ms": 10.1,
+        "upstream_ms": 110.0,
+        "headers": {
+          "x-envoy-upstream-service-time": "110",
+          "x-moss-box": "gh013",
+          "x-moss-request-id": "fbb0c1d0d6694dae9992841d7ed2056f",
+          "x-moss-retrieve-ms": "10.1",
+          "x-ratelimit-limit-requests": "120",
+          "x-ratelimit-limit-tokens": "600000",
+          "x-ratelimit-remaining-requests": "9",
+          "x-ratelimit-remaining-tokens": "599183",
+          "x-ratelimit-reset-requests": "1s",
+          "x-ratelimit-reset-tokens": "1s"
+        }
+      },
+      {
+        "status": 200,
+        "ttfb_ms": 363.3,
+        "ttft_ms": 364.71,
+        "retrieve_ms": 10.5,
+        "upstream_ms": 111.0,
+        "headers": {
+          "x-envoy-upstream-service-time": "111",
+          "x-moss-box": "gh013",
+          "x-moss-request-id": "af5bcfc4b22d45a58984cd94d78aba26",
+          "x-moss-retrieve-ms": "10.5",
+          "x-ratelimit-limit-requests": "120",
+          "x-ratelimit-limit-tokens": "600000",
+          "x-ratelimit-remaining-requests": "9",
+          "x-ratelimit-remaining-tokens": "599187",
+          "x-ratelimit-reset-requests": "1s",
+          "x-ratelimit-reset-tokens": "1s"
+        }
+      },
+      {
+        "status": 200,
+        "ttfb_ms": 389.89,
+        "ttft_ms": 391.16,
+        "retrieve_ms": 10.3,
+        "upstream_ms": 108.0,
+        "headers": {
+          "x-envoy-upstream-service-time": "108",
+          "x-moss-box": "gh013",
+          "x-moss-request-id": "2f097bac9fba4f038f10fcac5bb3ce20",
+          "x-moss-retrieve-ms": "10.3",
+          "x-ratelimit-limit-requests": "120",
+          "x-ratelimit-limit-tokens": "600000",
+          "x-ratelimit-remaining-requests": "9",
+          "x-ratelimit-remaining-tokens": "599184",
+          "x-ratelimit-reset-requests": "1s",
+          "x-ratelimit-reset-tokens": "1s"
+        }
+      },
+      {
+        "status": 200,
+        "ttfb_ms": 368.96,
+        "ttft_ms": 370.62,
+        "retrieve_ms": 10.5,
+        "upstream_ms": 110.0,
+        "headers": {
+          "x-envoy-upstream-service-time": "110",
+          "x-moss-box": "gh013",
+          "x-moss-request-id": "91737df5534d4ecf9ca1589816eae817",
+          "x-moss-retrieve-ms": "10.5",
+          "x-ratelimit-limit-requests": "120",
+          "x-ratelimit-limit-tokens": "600000",
+          "x-ratelimit-remaining-requests": "9",
+          "x-ratelimit-remaining-tokens": "599186",
+          "x-ratelimit-reset-requests": "1s",
+          "x-ratelimit-reset-tokens": "1s"
+        }
+      },
+      {
+        "status": 200,
+        "ttfb_ms": 372.37,
+        "ttft_ms": 372.74,
+        "retrieve_ms": 10.1,
+        "upstream_ms": 109.0,
+        "headers": {
+          "x-envoy-upstream-service-time": "109",
+          "x-moss-box": "gh013",
+          "x-moss-request-id": "072695b073f04d6c93c744db2b18abf3",
+          "x-moss-retrieve-ms": "10.1",
+          "x-ratelimit-limit-requests": "120",
+          "x-ratelimit-limit-tokens": "600000",
+          "x-ratelimit-remaining-requests": "9",
+          "x-ratelimit-remaining-tokens": "599182",
+          "x-ratelimit-reset-requests": "1s",
+          "x-ratelimit-reset-tokens": "1s"
+        }
+      }
+    ]
+  },
+  "cached_grounded": {
+    "requests": 20,
+    "non_200": [],
+    "ttft_ms": {
+      "n": 20,
+      "min": 252.13,
+      "p50": 273.81,
+      "p95": 697.53,
+      "max": 936.07
+    },
+    "ttfb_ms": {
+      "n": 20,
+      "min": 251.04,
+      "p50": 271.23,
+      "p95": 695.88,
+      "max": 935.63
+    },
+    "x_moss_retrieve_ms": {
+      "n": 20,
+      "min": 0.0,
+      "p50": 0.0,
+      "p95": 0.0,
+      "max": 0.0
+    },
+    "x_envoy_upstream_ms": {
+      "n": 20,
+      "min": 1.0,
+      "p50": 2.0,
+      "p95": 3.0,
+      "max": 3.0
+    },
+    "prime": {
+      "status": 200,
+      "ttfb_ms": 366.72,
+      "ttft_ms": 375.23,
+      "retrieve_ms": 10.5,
+      "upstream_ms": 109.0,
+      "headers": {
+        "x-envoy-upstream-service-time": "109",
+        "x-moss-box": "gh013",
+        "x-moss-request-id": "6b12a2e3ed0d4236bb95e644b42ae9fb",
+        "x-moss-retrieve-ms": "10.5",
+        "x-ratelimit-limit-requests": "120",
+        "x-ratelimit-limit-tokens": "600000",
+        "x-ratelimit-remaining-requests": "9",
+        "x-ratelimit-remaining-tokens": "599185",
+        "x-ratelimit-reset-requests": "1s",
+        "x-ratelimit-reset-tokens": "1s"
+      }
+    },
+    "rows": [
+      {
+        "status": 200,
+        "ttfb_ms": 254.31,
+        "ttft_ms": 256.29,
+        "retrieve_ms": 0.0,
+        "upstream_ms": 2.0,
+        "headers": {
+          "x-envoy-upstream-service-time": "2",
+          "x-moss-box": "gh013",
+          "x-moss-request-id": "b70a1a91b66c44229a5ed29317e11436",
+          "x-moss-retrieve-ms": "0.0",
+          "x-ratelimit-limit-requests": "120",
+          "x-ratelimit-limit-tokens": "600000",
+          "x-ratelimit-remaining-requests": "9",
+          "x-ratelimit-remaining-tokens": "599080",
+          "x-ratelimit-reset-requests": "1s",
+          "x-ratelimit-reset-tokens": "1s"
+        }
+      },
+      {
+        "status": 200,
+        "ttfb_ms": 402.14,
+        "ttft_ms": 405.83,
+        "retrieve_ms": 0.0,
+        "upstream_ms": 2.0,
+        "headers": {
+          "x-envoy-upstream-service-time": "2",
+          "x-moss-box": "gh013",
+          "x-moss-request-id": "5b89db34cbef409eb5b252630655329b",
+          "x-moss-retrieve-ms": "0.0",
+          "x-ratelimit-limit-requests": "120",
+          "x-ratelimit-limit-tokens": "600000",
+          "x-ratelimit-remaining-requests": "9",
+          "x-ratelimit-remaining-tokens": "599080",
+          "x-ratelimit-reset-requests": "1s",
+          "x-ratelimit-reset-tokens": "1s"
+        }
+      },
+      {
+        "status": 200,
+        "ttfb_ms": 391.91,
+        "ttft_ms": 392.82,
+        "retrieve_ms": 0.0,
+        "upstream_ms": 3.0,
+        "headers": {
+          "x-envoy-upstream-service-time": "3",
+          "x-moss-box": "gh013",
+          "x-moss-request-id": "e9aa9f348be54fc292f7c4420022c41c",
+          "x-moss-retrieve-ms": "0.0",
+          "x-ratelimit-limit-requests": "120",
+          "x-ratelimit-limit-tokens": "600000",
+          "x-ratelimit-remaining-requests": "9",
+          "x-ratelimit-remaining-tokens": "599080",
+          "x-ratelimit-reset-requests": "1s",
+          "x-ratelimit-reset-tokens": "1s"
+        }
+      },
+      {
+        "status": 200,
+        "ttfb_ms": 462.6,
+        "ttft_ms": 463.31,
+        "retrieve_ms": 0.0,
+        "upstream_ms": 3.0,
+        "headers": {
+          "x-envoy-upstream-service-time": "3",
+          "x-moss-box": "gh013",
+          "x-moss-request-id": "8237e3dafc50464a975b256c731ee93f",
+          "x-moss-retrieve-ms": "0.0",
+          "x-ratelimit-limit-requests": "120",
+          "x-ratelimit-limit-tokens": "600000",
+          "x-ratelimit-remaining-requests": "9",
+          "x-ratelimit-remaining-tokens": "599080",
+          "x-ratelimit-reset-requests": "1s",
+          "x-ratelimit-reset-tokens": "1s"
+        }
+      },
+      {
+        "status": 200,
+        "ttfb_ms": 935.63,
+        "ttft_ms": 936.07,
+        "retrieve_ms": 0.0,
+        "upstream_ms": 3.0,
+        "headers": {
+          "x-envoy-upstream-service-time": "3",
+          "x-moss-box": "gh013",
+          "x-moss-request-id": "8b08d3b0baf24a2185a370938f512ed7",
+          "x-moss-retrieve-ms": "0.0",
+          "x-ratelimit-limit-requests": "120",
+          "x-ratelimit-limit-tokens": "600000",
+          "x-ratelimit-remaining-requests": "9",
+          "x-ratelimit-remaining-tokens": "599080",
+          "x-ratelimit-reset-requests": "1s",
+          "x-ratelimit-reset-tokens": "1s"
+        }
+      },
+      {
+        "status": 200,
+        "ttfb_ms": 284.2,
+        "ttft_ms": 284.96,
+        "retrieve_ms": 0.0,
+        "upstream_ms": 2.0,
+        "headers": {
+          "x-envoy-upstream-service-time": "2",
+          "x-moss-box": "gh013",
+          "x-moss-request-id": "e6f3876b0dc342c4933952358ae67f53",
+          "x-moss-retrieve-ms": "0.0",
+          "x-ratelimit-limit-requests": "120",
+          "x-ratelimit-limit-tokens": "600000",
+          "x-ratelimit-remaining-requests": "9",
+          "x-ratelimit-remaining-tokens": "599080",
+          "x-ratelimit-reset-requests": "1s",
+          "x-ratelimit-reset-tokens": "1s"
+        }
+      },
+      {
+        "status": 200,
+        "ttfb_ms": 251.72,
+        "ttft_ms": 252.13,
+        "retrieve_ms": 0.0,
+        "upstream_ms": 2.0,
+        "headers": {
+          "x-envoy-upstream-service-time": "2",
+          "x-moss-box": "gh013",
+          "x-moss-request-id": "c9d9b14c160b444bb0d60f4b962b0716",
+          "x-moss-retrieve-ms": "0.0",
+          "x-ratelimit-limit-requests": "120",
+          "x-ratelimit-limit-tokens": "600000",
+          "x-ratelimit-remaining-requests": "9",
+          "x-ratelimit-remaining-tokens": "599080",
+          "x-ratelimit-reset-requests": "1s",
+          "x-ratelimit-reset-tokens": "1s"
+        }
+      },
+      {
+        "status": 200,
+        "ttfb_ms": 254.48,
+        "ttft_ms": 254.95,
+        "retrieve_ms": 0.0,
+        "upstream_ms": 2.0,
+        "headers": {
+          "x-envoy-upstream-service-time": "2",
+          "x-moss-box": "gh013",
+          "x-moss-request-id": "89c49c463bc84dbab1fc9997d0689b10",
+          "x-moss-retrieve-ms": "0.0",
+          "x-ratelimit-limit-requests": "120",
+          "x-ratelimit-limit-tokens": "600000",
+          "x-ratelimit-remaining-requests": "9",
+          "x-ratelimit-remaining-tokens": "599080",
+          "x-ratelimit-reset-requests": "1s",
+          "x-ratelimit-reset-tokens": "1s"
+        }
+      },
+      {
+        "status": 200,
+        "ttfb_ms": 262.23,
+        "ttft_ms": 270.76,
+        "retrieve_ms": 0.0,
+        "upstream_ms": 2.0,
+        "headers": {
+          "x-envoy-upstream-service-time": "2",
+          "x-moss-box": "gh013",
+          "x-moss-request-id": "4660c1910a074971b6e9702096a0481c",
+          "x-moss-retrieve-ms": "0.0",
+          "x-ratelimit-limit-requests": "120",
+          "x-ratelimit-limit-tokens": "600000",
+          "x-ratelimit-remaining-requests": "9",
+          "x-ratelimit-remaining-tokens": "599080",
+          "x-ratelimit-reset-requests": "1s",
+          "x-ratelimit-reset-tokens": "1s"
+        }
+      },
+      {
+        "status": 200,
+        "ttfb_ms": 271.3,
+        "ttft_ms": 272.44,
+        "retrieve_ms": 0.0,
+        "upstream_ms": 2.0,
+        "headers": {
+          "x-envoy-upstream-service-time": "2",
+          "x-moss-box": "gh013",
+          "x-moss-request-id": "4294542bed3d4844b8a9db62ac80162d",
+          "x-moss-retrieve-ms": "0.0",
+          "x-ratelimit-limit-requests": "120",
+          "x-ratelimit-limit-tokens": "600000",
+          "x-ratelimit-remaining-requests": "9",
+          "x-ratelimit-remaining-tokens": "599080",
+          "x-ratelimit-reset-requests": "1s",
+          "x-ratelimit-reset-tokens": "1s"
+        }
+      },
+      {
+        "status": 200,
+        "ttfb_ms": 273.89,
+        "ttft_ms": 275.19,
+        "retrieve_ms": 0.0,
+        "upstream_ms": 2.0,
+        "headers": {
+          "x-envoy-upstream-service-time": "2",
+          "x-moss-box": "gh013",
+          "x-moss-request-id": "e4654eac7f6b4d3aab00190439dff21a",
+          "x-moss-retrieve-ms": "0.0",
+          "x-ratelimit-limit-requests": "120",
+          "x-ratelimit-limit-tokens": "600000",
+          "x-ratelimit-remaining-requests": "9",
+          "x-ratelimit-remaining-tokens": "599080",
+          "x-ratelimit-reset-requests": "1s",
+          "x-ratelimit-reset-tokens": "1s"
+        }
+      },
+      {
+        "status": 200,
+        "ttfb_ms": 267.52,
+        "ttft_ms": 277.38,
+        "retrieve_ms": 0.0,
+        "upstream_ms": 2.0,
+        "headers": {
+          "x-envoy-upstream-service-time": "2",
+          "x-moss-box": "gh013",
+          "x-moss-request-id": "4002541285b945cc9ead8ae44773e3e8",
+          "x-moss-retrieve-ms": "0.0",
+          "x-ratelimit-limit-requests": "120",
+          "x-ratelimit-limit-tokens": "600000",
+          "x-ratelimit-remaining-requests": "9",
+          "x-ratelimit-remaining-tokens": "599080",
+          "x-ratelimit-reset-requests": "1s",
+          "x-ratelimit-reset-tokens": "1s"
+        }
+      },
+      {
+        "status": 200,
+        "ttfb_ms": 361.8,
+        "ttft_ms": 362.43,
+        "retrieve_ms": 0.0,
+        "upstream_ms": 2.0,
+        "headers": {
+          "x-envoy-upstream-service-time": "2",
+          "x-moss-box": "gh013",
+          "x-moss-request-id": "6cd67af4acc84aa6bdefbfbc825b47f1",
+          "x-moss-retrieve-ms": "0.0",
+          "x-ratelimit-limit-requests": "120",
+          "x-ratelimit-limit-tokens": "600000",
+          "x-ratelimit-remaining-requests": "9",
+          "x-ratelimit-remaining-tokens": "599080",
+          "x-ratelimit-reset-requests": "1s",
+          "x-ratelimit-reset-tokens": "1s"
+        }
+      },
+      {
+        "status": 200,
+        "ttfb_ms": 457.04,
+        "ttft_ms": 461.39,
+        "retrieve_ms": 0.0,
+        "upstream_ms": 2.0,
+        "headers": {
+          "x-envoy-upstream-service-time": "2",
+          "x-moss-box": "gh013",
+          "x-moss-request-id": "fca40d83c1e24a6ca070e112dfba8d54",
+          "x-moss-retrieve-ms": "0.0",
+          "x-ratelimit-limit-requests": "120",
+          "x-ratelimit-limit-tokens": "600000",
+          "x-ratelimit-remaining-requests": "9",
+          "x-ratelimit-remaining-tokens": "599080",
+          "x-ratelimit-reset-requests": "1s",
+          "x-ratelimit-reset-tokens": "1s"
+        }
+      },
+      {
+        "status": 200,
+        "ttfb_ms": 683.26,
+        "ttft_ms": 684.98,
+        "retrieve_ms": 0.0,
+        "upstream_ms": 2.0,
+        "headers": {
+          "x-envoy-upstream-service-time": "2",
+          "x-moss-box": "gh013",
+          "x-moss-request-id": "ed93accbddae4502bb1c94a6479af8a1",
+          "x-moss-retrieve-ms": "0.0",
+          "x-ratelimit-limit-requests": "120",
+          "x-ratelimit-limit-tokens": "600000",
+          "x-ratelimit-remaining-requests": "9",
+          "x-ratelimit-remaining-tokens": "599080",
+          "x-ratelimit-reset-requests": "1s",
+          "x-ratelimit-reset-tokens": "1s"
+        }
+      },
+      {
+        "status": 200,
+        "ttfb_ms": 254.68,
+        "ttft_ms": 256.21,
+        "retrieve_ms": 0.0,
+        "upstream_ms": 2.0,
+        "headers": {
+          "x-envoy-upstream-service-time": "2",
+          "x-moss-box": "gh013",
+          "x-moss-request-id": "ad66dbad99134cd49ce70864006c8d14",
+          "x-moss-retrieve-ms": "0.0",
+          "x-ratelimit-limit-requests": "120",
+          "x-ratelimit-limit-tokens": "600000",
+          "x-ratelimit-remaining-requests": "9",
+          "x-ratelimit-remaining-tokens": "599080",
+          "x-ratelimit-reset-requests": "1s",
+          "x-ratelimit-reset-tokens": "1s"
+        }
+      },
+      {
+        "status": 200,
+        "ttfb_ms": 257.28,
+        "ttft_ms": 258.84,
+        "retrieve_ms": 0.0,
+        "upstream_ms": 2.0,
+        "headers": {
+          "x-envoy-upstream-service-time": "2",
+          "x-moss-box": "gh013",
+          "x-moss-request-id": "d8ec1c6a0abe415fbda80547c2518560",
+          "x-moss-retrieve-ms": "0.0",
+          "x-ratelimit-limit-requests": "120",
+          "x-ratelimit-limit-tokens": "600000",
+          "x-ratelimit-remaining-requests": "9",
+          "x-ratelimit-remaining-tokens": "599081",
+          "x-ratelimit-reset-requests": "1s",
+          "x-ratelimit-reset-tokens": "1s"
+        }
+      },
+      {
+        "status": 200,
+        "ttfb_ms": 271.15,
+        "ttft_ms": 272.38,
+        "retrieve_ms": 0.0,
+        "upstream_ms": 2.0,
+        "headers": {
+          "x-envoy-upstream-service-time": "2",
+          "x-moss-box": "gh013",
+          "x-moss-request-id": "43249c1cfdee4e69a6ea1c037f50d940",
+          "x-moss-retrieve-ms": "0.0",
+          "x-ratelimit-limit-requests": "120",
+          "x-ratelimit-limit-tokens": "600000",
+          "x-ratelimit-remaining-requests": "9",
+          "x-ratelimit-remaining-tokens": "599080",
+          "x-ratelimit-reset-requests": "1s",
+          "x-ratelimit-reset-tokens": "1s"
+        }
+      },
+      {
+        "status": 200,
+        "ttfb_ms": 267.24,
+        "ttft_ms": 268.48,
+        "retrieve_ms": 0.0,
+        "upstream_ms": 1.0,
+        "headers": {
+          "x-envoy-upstream-service-time": "1",
+          "x-moss-box": "gh013",
+          "x-moss-request-id": "5708de5ef9c5442c9641b654e590fe88",
+          "x-moss-retrieve-ms": "0.0",
+          "x-ratelimit-limit-requests": "120",
+          "x-ratelimit-limit-tokens": "600000",
+          "x-ratelimit-remaining-requests": "9",
+          "x-ratelimit-remaining-tokens": "599080",
+          "x-ratelimit-reset-requests": "1s",
+          "x-ratelimit-reset-tokens": "1s"
+        }
+      },
+      {
+        "status": 200,
+        "ttfb_ms": 251.04,
+        "ttft_ms": 252.66,
+        "retrieve_ms": 0.0,
+        "upstream_ms": 2.0,
+        "headers": {
+          "x-envoy-upstream-service-time": "2",
+          "x-moss-box": "gh013",
+          "x-moss-request-id": "cef4e351082b4bc0bd2c412700be19f0",
+          "x-moss-retrieve-ms": "0.0",
+          "x-ratelimit-limit-requests": "120",
+          "x-ratelimit-limit-tokens": "600000",
+          "x-ratelimit-remaining-requests": "9",
+          "x-ratelimit-remaining-tokens": "599080",
+          "x-ratelimit-reset-requests": "1s",
+          "x-ratelimit-reset-tokens": "1s"
+        }
+      }
+    ]
+  },
+  "first_cached_response_headers": {
+    "x-envoy-upstream-service-time": "2",
+    "x-moss-box": "gh013",
+    "x-moss-request-id": "b70a1a91b66c44229a5ed29317e11436",
+    "x-moss-retrieve-ms": "0.0",
+    "x-ratelimit-limit-requests": "120",
+    "x-ratelimit-limit-tokens": "600000",
+    "x-ratelimit-remaining-requests": "9",
+    "x-ratelimit-remaining-tokens": "599080",
+    "x-ratelimit-reset-requests": "1s",
+    "x-ratelimit-reset-tokens": "1s"
+  }
+}

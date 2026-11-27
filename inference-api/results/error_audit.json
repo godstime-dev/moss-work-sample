@@ -1,0 +1,159 @@
+{
+  "meta": {
+    "run_at_utc": "2026-11-26T12:27:13.981939+00:00",
+    "httpx_version": "0.28.1",
+    "base_url": "https://inference.moss.dev/v1",
+    "note": "After the run, search Portal Logs & Traces for each request id (window: first to last sent_at_utc)."
+  },
+  "cases": [
+    {
+      "case": "control_valid_request",
+      "sent_at_utc": "2026-11-26T12:27:06.419261+00:00",
+      "status": 200,
+      "content_type": "application/json",
+      "header_request_id": "4210b38ac770468eba9a5bee1d6479b5",
+      "body_request_id": null,
+      "response_id": "resp_4210b38ac770468eba9a5bee1d6479b5",
+      "headers": {
+        "content-type": "application/json",
+        "x-moss-request-id": "4210b38ac770468eba9a5bee1d6479b5",
+        "x-ratelimit-limit-requests": "120",
+        "x-ratelimit-limit-tokens": "600000",
+        "x-ratelimit-remaining-requests": "9",
+        "x-ratelimit-remaining-tokens": "599904",
+        "x-ratelimit-reset-requests": "1s",
+        "x-ratelimit-reset-tokens": "1s"
+      },
+      "body": {
+        "id": "resp_4210b38ac770468eba9a5bee1d6479b5",
+        "model": "moss/fastlane-1"
+      }
+    },
+    {
+      "case": "wrong_api_key",
+      "sent_at_utc": "2026-11-26T12:27:08.089738+00:00",
+      "status": 401,
+      "content_type": "application/json",
+      "header_request_id": "52fb12ccbce14228b3e821769f8e3951",
+      "body_request_id": "52fb12ccbce14228b3e821769f8e3951",
+      "response_id": null,
+      "headers": {
+        "content-type": "application/json",
+        "x-moss-request-id": "52fb12ccbce14228b3e821769f8e3951"
+      },
+      "body": {
+        "error": {
+          "message": "The project credentials were rejected",
+          "type": "authentication_error",
+          "code": "authentication_error",
+          "request_id": "52fb12ccbce14228b3e821769f8e3951"
+        }
+      }
+    },
+    {
+      "case": "nonexistent_model_id",
+      "sent_at_utc": "2026-11-26T12:27:09.654176+00:00",
+      "status": 400,
+      "content_type": "application/json",
+      "header_request_id": "fe79476ac80643eda8f67dbf99f24d32",
+      "body_request_id": "fe79476ac80643eda8f67dbf99f24d32",
+      "response_id": null,
+      "headers": {
+        "content-type": "application/json",
+        "x-moss-request-id": "fe79476ac80643eda8f67dbf99f24d32"
+      },
+      "body": {
+        "error": {
+          "message": "Unknown model moss/nonexistent-model-xyz. Send model moss/fastlane-1, or a vendor model name with your own key in X-Moss-Provider-Key.",
+          "type": "invalid_request_error",
+          "code": "model_not_found",
+          "request_id": "fe79476ac80643eda8f67dbf99f24d32"
+        }
+      }
+    },
+    {
+      "case": "nonexistent_index_name",
+      "sent_at_utc": "2026-11-26T12:27:10.421393+00:00",
+      "status": 403,
+      "content_type": "application/json",
+      "header_request_id": "67f55153917c4b4b8fb26042940acd1c",
+      "body_request_id": "67f55153917c4b4b8fb26042940acd1c",
+      "response_id": null,
+      "headers": {
+        "content-type": "application/json",
+        "x-moss-request-id": "67f55153917c4b4b8fb26042940acd1c"
+      },
+      "body": {
+        "error": {
+          "message": "X-Moss-Indexes names an index outside this project",
+          "type": "permission_error",
+          "code": "permission_error",
+          "request_id": "67f55153917c4b4b8fb26042940acd1c"
+        }
+      }
+    },
+    {
+      "case": "malformed_index_header",
+      "sent_at_utc": "2026-11-26T12:27:11.453654+00:00",
+      "status": 403,
+      "content_type": "application/json",
+      "header_request_id": "7a6037b98e6f4dee91ae91089033f6cc",
+      "body_request_id": "7a6037b98e6f4dee91ae91089033f6cc",
+      "response_id": null,
+      "headers": {
+        "content-type": "application/json",
+        "x-moss-request-id": "7a6037b98e6f4dee91ae91089033f6cc"
+      },
+      "body": {
+        "error": {
+          "message": "X-Moss-Indexes names an index outside this project",
+          "type": "permission_error",
+          "code": "permission_error",
+          "request_id": "7a6037b98e6f4dee91ae91089033f6cc"
+        }
+      }
+    },
+    {
+      "case": "malformed_json_body",
+      "sent_at_utc": "2026-11-26T12:27:12.385503+00:00",
+      "status": 400,
+      "content_type": "application/json",
+      "header_request_id": "b345beca7dcd4b60b45bb4b2b26ea933",
+      "body_request_id": "b345beca7dcd4b60b45bb4b2b26ea933",
+      "response_id": null,
+      "headers": {
+        "content-type": "application/json",
+        "x-moss-request-id": "b345beca7dcd4b60b45bb4b2b26ea933"
+      },
+      "body": {
+        "error": {
+          "message": "Request body must be JSON",
+          "type": "invalid_request_error",
+          "code": "invalid_request_error",
+          "request_id": "b345beca7dcd4b60b45bb4b2b26ea933"
+        }
+      }
+    },
+    {
+      "case": "missing_input_field",
+      "sent_at_utc": "2026-11-26T12:27:13.190972+00:00",
+      "status": 400,
+      "content_type": "application/json",
+      "header_request_id": "a9455ed72d5541a2a914c325b1344b80",
+      "body_request_id": "a9455ed72d5541a2a914c325b1344b80",
+      "response_id": null,
+      "headers": {
+        "content-type": "application/json",
+        "x-moss-request-id": "a9455ed72d5541a2a914c325b1344b80"
+      },
+      "body": {
+        "error": {
+          "message": "input must be a string or a list of items",
+          "type": "invalid_request_error",
+          "code": "invalid_request_error",
+          "request_id": "a9455ed72d5541a2a914c325b1344b80"
+        }
+      }
+    }
+  ]
+}

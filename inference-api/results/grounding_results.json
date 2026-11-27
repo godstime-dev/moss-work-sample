@@ -1,0 +1,28 @@
+{
+  "meta": {
+    "run_at_utc": "2026-11-26T12:13:00.490495+00:00",
+    "moss_version": "1.26.0",
+    "openai_version": "3.59.0",
+    "base_url": "https://inference.moss.dev/v1",
+    "question": "Do you ship to Canada?",
+    "note": "Requires the 'faq' index to exist (Quickstart step 5)."
+  },
+  "ungrounded_fastlane": {
+    "output_text": "I am the support agent for Acme. To provide an accurate answer regarding shipping to Canada, I need a bit more context about which specific product or service you are inquiring about, as shipping policies can vary.\n\nCould you please clarify which Acme product or service you are referring to?",
+    "mentions_5_to_7_business_days": false
+  },
+  "grounded_fastlane": {
+    "output_text": "Yes, we ship to Canada and the US. Delivery takes 5 to 7 business days.",
+    "mentions_5_to_7_business_days": true
+  },
+  "grounded_claude_haiku": {
+    "output_text": "Yes, we ship to Canada and the US. Delivery takes 5 to 7 business days.",
+    "mentions_5_to_7_business_days": true
+  },
+  "openai_sdk_grounded": {
+    "status": 200,
+    "url": "https://inference.moss.dev/v1/responses",
+    "output_text": "Yes, we ship to Canada and the US. Delivery takes 5 to 7 business days.",
+    "mentions_5_to_7_business_days": true
+  }
+}

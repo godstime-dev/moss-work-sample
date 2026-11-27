@@ -1,0 +1,95 @@
+{
+  "id": "task_1fd47259640e4104a4eaec1682ba0617",
+  "object": "task",
+  "status": "completed",
+  "title": "Extract inspirational quotes from website",
+  "goal": "Go to https://quotes.toscrape.com, click the 'inspirational' tag in the right sidebar, and extract the first two quotes and their authors.",
+  "environment": {
+    "type": "browser",
+    "start_url": "https://quotes.toscrape.com"
+  },
+  "output_schema": {
+    "type": "object",
+    "required": [
+      "quotes"
+    ],
+    "properties": {
+      "quotes": {
+        "type": "array",
+        "items": {
+          "type": "object",
+          "required": [
+            "text",
+            "author"
+          ],
+          "properties": {
+            "text": {
+              "type": "string"
+            },
+            "author": {
+              "type": "string"
+            }
+          }
+        }
+      }
+    }
+  },
+  "limits": {
+    "max_cost_usd": 0.05,
+    "max_runtime_seconds": 120
+  },
+  "model": "moss-balanced",
+  "effort": "medium",
+  "metadata": null,
+  "byok": false,
+  "result": {
+    "output": {
+      "quotes": [
+        {
+          "text": "\u201cThere are only two ways to live your life. One is as though nothing is a miracle. The other is as though everything is a miracle.\u201d",
+          "author": "Albert Einstein"
+        },
+        {
+          "text": "\u201cImperfection is beauty, madness is genius and it's better to be absolutely ridiculous than absolutely boring.\u201d",
+          "author": "Marilyn Monroe"
+        }
+      ]
+    },
+    "output_text": "Source: https://quotes.toscrape.com/tag/inspirational/\n\n{\"quotes\":[{\"text\":\"\u201cThere are only two ways to live your life. One is as though nothing is a miracle. The other is as though everything is a miracle.\u201d\",\"author\":\"Albert Einstein\"},{\"text\":\"\u201cImperfection is beauty, madness is genius and it's better to be absolutely ridiculous than absolutely boring.\u201d\",\"author\":\"Marilyn Monroe\"}]}"
+  },
+  "verification": {
+    "method": "output_schema",
+    "passed": true
+  },
+  "usage": {
+    "cost": {
+      "model_usd": 0.057675,
+      "total_usd": 0.058008,
+      "browser_usd": 0.0003333333333333333,
+      "traffic_usd": null
+    },
+    "steps": 4,
+    "cost_usd": 0.057675,
+    "model_calls": 5,
+    "input_tokens": 44072,
+    "output_tokens": 516,
+    "browser_minutes": 0.33,
+    "browser_seconds": 20,
+    "browser_traffic_mb": null,
+    "cached_input_tokens": 27433
+  },
+  "error": null,
+  "trace_available": true,
+  "video_available": false,
+  "video_state": "pending",
+  "live_url": "[REDACTED]",
+  "cancel_requested": false,
+  "created_at": "2026-11-27T04:11:09.454410+00:00",
+  "started_at": "2026-11-27T04:11:09.470988+00:00",
+  "finished_at": "2026-11-27T04:11:30.096038+00:00",
+  "files_expire_at": "2026-12-04T04:11:30.096038+00:00",
+  "zero_data_retention": false,
+  "content_expires_at": null,
+  "content_deleted_at": null,
+  "webhook": null
+}
